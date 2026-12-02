@@ -33,14 +33,13 @@ public class MultiplicacaoMatrizes {
 
         @Override
         public void run() {
-            // cada thread escreve só nas suas linhas de C, então não precisa de sincronização
             multiplicarLinhas(matrizA, matrizB, matrizC, linhaInicio, linhaFim);
         }
     }
 
     private static void multiplicarLinhas(double[][] a, double[][] b, double[][] c, int linhaInicio, int linhaFim) {
-        int m = b.length;      // colunas de A = linhas de B
-        int p = b[0].length;   // colunas de B
+        int m = b.length;  
+        int p = b[0].length; 
         for (int i = linhaInicio; i < linhaFim; i++) {
             double[] linhaC = c[i];
             double[] linhaA = a[i];
@@ -72,7 +71,6 @@ public class MultiplicacaoMatrizes {
         int linhaAtual = 0;
 
         for (int t = 0; t < threadsEfetivas; t++) {
-            // distribui as linhas restantes entre as primeiras threads
             int qtdLinhas = tamanhoBase + (t < resto ? 1 : 0);
             int inicio = linhaAtual;
             int fim = inicio + qtdLinhas;
@@ -99,7 +97,6 @@ public class MultiplicacaoMatrizes {
         double[][] matriz = new double[linhas][colunas];
         for (int i = 0; i < linhas; i++) {
             for (int j = 0; j < colunas; j++) {
-                // valores pequenos evitam estouro (overflow) em matrizes grandes
                 matriz[i][j] = 1.0 + random.nextInt(10);
             }
         }
