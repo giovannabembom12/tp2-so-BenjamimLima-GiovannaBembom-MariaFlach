@@ -88,7 +88,7 @@ public abstract class JanelaEditorBase extends JFrame {
 		Log.registrar("janela criada. Dicionário com " + dicionario.getTamanho() + " palavras.");
 	}
 
-	// Botão "Corrigir ortografia"
+	// Botão "verificar ortografia"
 	protected abstract void corrigir();
 
 	protected abstract void salvar();
@@ -109,7 +109,7 @@ public abstract class JanelaEditorBase extends JFrame {
 		barraFerramentas.setFloatable(false);
 		JButton btnAbrir = new JButton("Abrir");
 		JButton btnSalvar = new JButton("Salvar");
-		JButton btnCorrigir = new JButton("Corrigir ortografia");
+		JButton btnCorrigir = new JButton("Verificar ortografia");
 		JButton btnLimparLog = new JButton("Limpar log");
 		btnAbrir.addActionListener(e -> abrirArquivo());
 		btnSalvar.addActionListener(e -> salvar());
