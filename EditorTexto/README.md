@@ -118,8 +118,3 @@ Correção do `texto_teste.txt` na máquina C2 (Intel Core i7-9750H, 6 núcleos 
 | Paralela | 16 | 1,41 s | 14,36 |
 
 A tabela completa e a análise estão no relatório do trabalho.
-
-## Fontes
-
-- Parte do código foi desenvolvida com auxílio de IA (Claude, da Anthropic).
-- O dicionário foi gerado a partir da lista de palavras em português do pacote [`pyspellchecker`](https://pypi.org/project/pyspellchecker/).
